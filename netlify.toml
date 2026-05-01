@@ -1,0 +1,61 @@
+[build]
+  publish = "."
+
+# Static HTML site: no build command required.
+
+# Clean URL redirects (allow /about in addition to /about.html)
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/disclaimer"
+  to = "/disclaimer.html"
+  status = 200
+
+[[redirects]]
+  from = "/instagram-tiktok-hashtag-tool"
+  to = "/instagram-tiktok-hashtag-tool.html"
+  status = 200
+
+[[redirects]]
+  from = "/youtube-tags-generator"
+  to = "/youtube-tags-generator.html"
+  status = 200
+
+[[redirects]]
+  from = "/seo-keyword-tags-generator"
+  to = "/seo-keyword-tags-generator.html"
+  status = 200
+
+[[redirects]]
+  from = "/trending-tags-finder"
+  to = "/trending-tags-finder.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog-post-tags-generator"
+  to = "/blog-post-tags-generator.html"
+  status = 200
+
+# Fallback: unknown routes go to 404 page
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
